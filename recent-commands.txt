@@ -1,0 +1,40 @@
+  324  ls
+  325  vivek1
+  326  ls
+  327  cd vivek1
+  328  ls
+  329  cd ..
+  330  ls
+  331  cd vivek1
+  332  ls
+  333  cd ec2-user
+  334  ls
+  335  pwd
+  336  ls
+  337  pwd
+  338  cd ..
+  339  mv ec2-user vivek3
+  340  ls
+  341  pwd
+  342  ls
+  343  mv vivek3 ~
+  344  ls
+  345  cd ..
+  346  ls
+  347  cd vivek1
+  348  ls
+  349  rmdir vivek2
+  350  ls
+  351  cd ..
+  352  ls
+  353  pwd
+  354  sudo dnf install -y git
+  355  git config --global user.name "VivekNandimandalam"
+  356  git config --global user.email "VivekNandimandalam463@gmail.com"
+  357  git --version
+  358  pwd
+  359  mkdir linux-practice
+  360  ls
+  361  cd /home/ec2-user/linux-practice
+  362  printf "*.pem\n*.key\n.env\n" > .gitignore
+  363  history | tail -n 40 > recent-commands.txt
